@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Ejercicio de inglés
 
 Preparatic suele realizar un simulacro del ejercicio de inglés por convocatoria.

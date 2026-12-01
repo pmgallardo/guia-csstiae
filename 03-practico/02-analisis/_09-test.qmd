@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 ## Test del marco normativo
 
 Para ensayar en conocimiento del marco normativo por área, se recomienda el uso de tarjetas de estudio (*flashcards*), que permiten repasar de manera rápida y efectiva los conceptos clave.

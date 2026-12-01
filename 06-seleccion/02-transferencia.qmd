@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Transferencia
 
 Tras finalizar la fase de aprendizaje competencial básico tiene lugar la transferencia competencial al puesto, que consiste en un periodo de prácticas tutorizadas de 12 semanas (3 meses) de duración.

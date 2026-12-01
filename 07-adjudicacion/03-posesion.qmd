@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Toma de posesión
 
 Este apartado detalla aspectos relacionados con la toma de posesión en el destino asignado para el funcionario en prácticas recién designado.

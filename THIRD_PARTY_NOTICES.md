@@ -1,3 +1,11 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
+# THIRD_PARTY_NOTICES
+
 ## Objetivos de Desarrollo Sostenible de las Naciones Unidas
 
 Las imágenes de los Objetivos de Desarrollo Sostenible (ODS) almacenados en la carpeta `images/ods/` son © Naciones Unidas.

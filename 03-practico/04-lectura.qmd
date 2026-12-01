@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Lectura
 
 La lectura, habitualmente conocida como "la defensa", es la exposición oral en sesión pública ante el Tribunal calificador de las dos partes del ejercicio.

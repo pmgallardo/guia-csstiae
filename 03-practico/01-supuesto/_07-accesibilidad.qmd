@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 ## Accesibilidad (supuesto práctico) {#accesibilidad-supuesto-practico}
 
 La normativa obliga a que las webs y apps del sector público sean accesibles aplicando ciertos estándares, y están sujetos a auditorías de accesibilidad.

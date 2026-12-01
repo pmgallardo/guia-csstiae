@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Ejercicio práctico
 
 {{< include /03-practico/00-gen/_01-descripcion.qmd >}}

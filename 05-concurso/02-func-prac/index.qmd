@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Nombramiento de funcionarios en prácticas
 
 Una vez finalizada la fase de oposición (para ingreso libre) y concurso-oposición (para oposición) tiene lugar el nombramiento de funcionarios en prácticas.

@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 ## Modelado
 
 Cuando un apartado solicita un **modelo de datos**, en realidad está pidiendo se está pidiendo un modelo entidad-relación (E-R) o, en el paradigma de diagrama de clases, un diagrama de clases.

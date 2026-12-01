@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 ## Temáticas transversales
 
 En este apartado se revisan temáticas que pueden ser comunes a proyectos de distinta naturaleza.

@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 ## Realización del supuesto práctico
 
 En este apartado se indican algunos aspectos relacionados con la realización de la parte del supuesto práctico.

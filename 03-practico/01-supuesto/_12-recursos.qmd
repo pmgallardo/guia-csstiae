@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 ## Estimación de recursos
 
 Durante el diseño de un sistema informático se debe estimar la dimensión de cada uno de los recursos necesarios para crearlo y mantenerlo.

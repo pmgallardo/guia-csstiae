@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Resumen
 
 En este apartado se ofrece un resumen general del proceso de pruebas selectivas al CSSTIAE.

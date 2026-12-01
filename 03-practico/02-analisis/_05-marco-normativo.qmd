@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 ## Marco normativo
 
 Por convenio, se refieren las regulaciones europeas y españolas de la siguiente manera:

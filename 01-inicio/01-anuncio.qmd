@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Anuncio
 
 Cada nueva convocatoria del proceso de selección de ingreso al CSSTIAE se anuncia oficialmente a través del BOE.

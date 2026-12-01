@@ -1,0 +1,23 @@
+version = 1
+
+# Data and documents
+[[annotations]]
+path = [
+  # Datos
+  "**/*.csv", 
+  # Documentos de ofimática
+  "**/*.txt", 
+  "**/*.doc", 
+  "**/*.docx", 
+  "**/*.pdf",
+  "**/*.xls", 
+  "**/*.xlsx",
+  # Imágenes
+  "**/*.gif",
+  "**/*.jpeg",
+  "**/*.jpg",
+  "**/*.png",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Pablo Gallardo <https://pmgallardo.com>"
+SPDX-License-Identifier = "CC-BY-4.0"

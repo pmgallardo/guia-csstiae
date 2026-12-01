@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 Pablo Gallardo <https://pmgallardo.com>
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # guia-csstiae
 
 Este repositorio contiene los ficheros fuentes para una guía de preparación de las pruebas selectivas del Cuerpo Superior de Sistemas y Tecnologías de la Información de la Administración del Estado (CSSTIAE) del sector público español.
