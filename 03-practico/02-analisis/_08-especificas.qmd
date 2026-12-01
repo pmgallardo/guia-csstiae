@@ -452,7 +452,11 @@ El vocal suplente J. M. García es jefe de Área Intersectorial en la Intervenci
 ::: {.callout-note icon="false"}
 ## 📋 Marco de referencia
 - Regulaciones
-  - [L 38/2003](#BOE-A-2003-20977). General de Subvenciones.
+  - UE
+    - [Reg(UE) 2021/1058](#CELEX:32021R1058). FEDER y fondo de cohesión.
+    - [Reg(UE) 2021/1060](#CELEX:32021R1060). Reglamento de disposiciones comunes (RDC).
+  - ES
+    - [L 38/2003](#BOE-A-2003-20977). Ley General de Subvenciones (LGS).
 - Temas
   - 13. Convenios. Encomiendas de gestión. Colaboración público-privada
 :::

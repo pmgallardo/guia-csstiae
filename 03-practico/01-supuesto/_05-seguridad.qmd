@@ -199,10 +199,10 @@ La autenticación en el sistema se puede realizar mediante distintos medios, cuy
 
 - Usuario y contraseña
 - Biometría
-- DNI Electrónico
+- DNI electrónico
 - Cl@ve
-- Cl@ve Firma
-- Autentica: solo válido para empleados de la AGE.
+- Autentica: solo válido para empleados de la AGE
+- Representa
 
 Además, se debe valorar el emplear métodos de autenticación de dos factores (2FA) o multifactor (MFA).
 
@@ -217,15 +217,29 @@ El servidor de identidad debe llamar directamente a Cl@ve, en caso de que estén
 Convocatorias/tareas: 2019.6
 :::
 
+### Autenticación de representantes
+
+Para la autenticación de representantes existen dos posibilidades:
+
+1. El representante dispone de un **certificado de persona física** con el que se comprueba en [Representa](#representa) si tiene el poder de representación
+- El representante dispone de un **certificado de representación** que [Cl@ve](#clave) reconoce
+
+En el segundo caso no sería necesario emplear Representa.
+
 ### Gestión de riesgos
 
 ::: {.callout-note icon="false"}
 ## 📋 Marco de referencia
 - Temas
   - 47. Análisis y gestión de riesgos
+- Referencias
+  - [MAGERIT v3](https://administracionelectronica.gob.es/ctt/verPestanaGeneral.htm?idIniciativa=face)
+  - Documentación en formato web de [MAGERIT v3](https://pmgallardo.github.io/magerit-v3/).
 :::
 
 Este apartado trata sobre la evaluación de riesgos en proyectos de sistemas de la información.
+
+Para la gestión de riesgos, en la AGE se emplea la metodología MAGERIT v3, que es un método de análisis y gestión de riesgos de los sistemas de información. MAGERIT permite identificar, analizar y evaluar los riesgos asociados a los sistemas de información, así como definir medidas de seguridad para mitigarlos.
 
 ### Guías CCN-STIC
 

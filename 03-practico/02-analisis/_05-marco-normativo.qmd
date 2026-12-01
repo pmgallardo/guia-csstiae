@@ -286,6 +286,7 @@ La gestión de las subvenciones se rige por dos bloques (art. 8):
 - De gestión.
 
 Los **procedimientos de gestión** son los siguientes:
+
 1. **Concurrencia competitiva**. General.
 2. **Concesión directa**. Excepcional.
   1. Nominativo en Presupuestos Generales.
@@ -337,7 +338,7 @@ Frase plantilla para el ENI:
 > El sistema ha sido diseñado de acuerdo con los principios y criterios establecidos en el Esquema Nacional de Interoperabilidad, regulado en el RD 4/2010, favoreciendo la interoperabilidad organizativa, semántica y técnica, el uso de estándares aplicables y la adecuada gestión y conservación de la información durante todo su ciclo de vida.
 
 ::: {.callout-warning icon="false"}
-El ENI es un Real Decreto pese a tener un número bajo, que normalmente suele ir más asociado a las leyes.
+La mayoría de Reales Decretos dentro del temario suelen tener tres cifras, pero justamente el ENI es un Real Decreto pese a tener un número bajo y de una sola cifra (4/2010).
 :::
 
 #### L 19/2013. Transparencia, acceso a la información pública y buen gobierno {#BOE-A-2013-12887}

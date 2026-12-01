@@ -187,6 +187,16 @@ El Registro Electrónico de Apoderamiento (REA) es la figura legal del registro 
 
 Habilit@ es un registro de autorizaciones de funcionarios habilitados en el que se almacenan los permisos legales para actuar en nombre de la Administración Pública.
 
+#### Representa {#representa}
+
+::: {.callout-note icon="false"}
+## 📋 Marco de referencia
+- Referencias:
+  - <https://administracionelectronica.gob.es/ctt/verPestanaGeneral.htm?idIniciativa=face>
+:::
+
+
+
 ### Atención al ciudadano y empresa
 
 #### Mi Carpeta Ciudadana {#carpeta-ciudadana}
